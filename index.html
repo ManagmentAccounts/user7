@@ -2,13 +2,172 @@
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <title>صفحه تست من</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت شارژ و برداشت</title>
+
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f3f4f6;
+            padding: 30px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #333;
+            margin: 30px 0 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-bottom: 35px;
+            box-shadow: 0 3px 10px #0001;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 14px;
+            text-align: center;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        tr:hover {
+            background: #eaf2ff;
+        }
+
+        .positive {
+            color: green;
+            font-weight: bold;
+        }
+
+        .negative {
+            color: red;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 600px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <div class="container">
-        <h1>سلام دنیا! (Hello World)</h1>
-        <p>این اولین وب‌سایت آنلاین من است که با گیت‌هاب بالا آمده.</p>
-    </div>
-</body>
-</html>
+
+<div class="container">
+
+    <!-- جدول اول -->
+    <h2>جدول اول - اطلاعات شارژ</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>نام</th>
+                <th>کارگزاری</th>
+                <th>مبلغ شارژ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>علی</td>
+                <td>مفید</td>
+                <td>10,000,000</td>
+            </tr>
+            <tr>
+                <td>محمد</td>
+                <td>آگاه</td>
+                <td>15,000,000</td>
+            </tr>
+            <tr>
+                <td>رضا</td>
+                <td>فارابی</td>
+                <td>20,000,000</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <!-- جدول دوم -->
+    <h2>جدول دوم - اطلاعات شارژ</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>نام</th>
+                <th>کارگزاری</th>
+                <th>مبلغ شارژ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>حسین</td>
+                <td>مفید</td>
+                <td>5,000,000</td>
+            </tr>
+            <tr>
+                <td>امیر</td>
+                <td>آگاه</td>
+                <td>12,000,000</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <!-- جدول سوم -->
+    <h2>جدول سوم - محاسبه برداشت و طلب ماهانه</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>نام</th>
+                <th>مبلغ قابل برداشت ماهانه</th>
+                <th>مبلغ طلب ماهانه</th>
+                <th>برداشت مازاد از طلب</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>علی</td>
+                <td>15,000,000</td>
+                <td>10,000,000</td>
+                <td class="positive">5,000,000</td>
+            </tr>
+
+            <tr>
+                <td>محمد</td>
+                <td>12,000,000</td>
+                <td>15,000,000</td>
+                <td class="negative">-3,000,000</td>
+            </tr>
+
+            <tr>
+                <td>رضا</td>
+                <td>20,000,000</td>
+                <td>20,000,000</td>
+                <td>0</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
