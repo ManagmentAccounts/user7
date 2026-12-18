@@ -40,3 +40,18 @@ button.small { padding: 7px 10px; margin: 2px; font-size: 13px; }
   table { min-width: 600px; }
   h1 { font-size: 21px; }
 }
+.empty-box {
+    min-height: 100px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    color: #64748b;
+    font-size: 15px;
+    text-align: center;
+}
