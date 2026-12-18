@@ -234,7 +234,10 @@
             const input = document.createElement("input");
             input.type = "checkbox";
 
-            input.checked = localStorage.getItem("setting_" + i) === "on";
+            const savedSetting = localStorage.getItem("setting_" + i);
+
+
+            input.checked = savedSetting === null ? true : savedSetting === "on";
 
             const slider = document.createElement("span");
             slider.className = "slider";
