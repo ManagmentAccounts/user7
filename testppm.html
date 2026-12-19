@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت اطلاعات</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script defer src="js/admin.js"></script>
+ 
+</head>
+<body>
+  <main class="container">
+    <div class="topline">
+      <h1>پنل مدیریت اطلاعات</h1>
+      <a href="index.html">مشاهده صفحه اصلی</a>
+    </div>
+
+    <section class="panel">
+      <h2>مدیریت جدول اول - اطلاعات شارژ</h2>
+      <form id="charge-form" class="form-grid">
+        <input type="hidden" id="charge-id">
+        <label>نام<input id="charge-name" required maxlength="100"></label>
+        <label>کارگزاری<input id="charge-broker" required maxlength="100"></label>
+        <label>مبلغ شارژ<input id="charge-amount" type="text" inputmode="numeric" required></label>
+        <div class="actions">
+          <button type="submit">ذخیره اطلاعات</button>
+          <button type="button" class="secondary" id="charge-cancel">پاک کردن فرم</button>
+        </div>
+      </form>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>نام</th><th>کارگزاری</th><th>مبلغ شارژ</th><th>عملیات</th></tr></thead>
+          <tbody id="charges-body"><tr><td colspan="4">در حال دریافت...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>مدیریت جدول دوم - برداشت و طلب</h2>
+      <form id="claim-form" class="form-grid">
+        <input type="hidden" id="claim-id">
+        <label>نام<input id="claim-name" required maxlength="100"></label>
+        <label>مبلغ مجاز به برداشت ماهانه<input id="claim-monthly" type="number" step="1" required></label>
+        <label>مبلغ طلب اصلی<input id="claim-principal" type="number" step="1" required></label>
+        <div class="actions">
+          <button type="submit">ذخیره اطلاعات</button>
+          <button type="button" class="secondary" id="claim-cancel">پاک کردن فرم</button>
+        </div>
+      </form>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>نام</th><th>مبلغ مجاز به برداشت ماهانه</th><th>مبلغ طلب اصلی</th><th>عملیات</th></tr></thead>
+          <tbody id="claims-body"><tr><td colspan="4">در حال دریافت...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>مدیریت پیام صفحه اصلی</h2>
+      <form id="home-message-form" class="form-grid">
+        <label style="grid-column: 1 / -1;">متن پیام
+          <textarea id="home-message-input" maxlength="5000" rows="5"
+            placeholder="پیامی که در کادر صفحه اصلی نمایش داده می‌شود..."
+            style="width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;resize:vertical;"></textarea>
+        </label>
+        <div class="actions">
+          <button type="submit">ذخیره / ویرایش پیام</button>
+          <button type="button" class="secondary" id="home-message-clear">پاک کردن فرم</button>
+          <button type="button" class="danger" id="home-message-delete">حذف پیام از صفحه اصلی</button>
+        </div>
+      </form>
+      <p class="status" id="home-message-status" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>پیام فعلی در صفحه اصلی</th></tr></thead>
+          <tbody id="home-message-preview"><tr><td>در حال دریافت...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

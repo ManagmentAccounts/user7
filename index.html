@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت شارژ و برداشت</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>مدیریت شارژ و برداشت</h1>
+    <section>
+      <h2>جدول اول - اطلاعات شارژ</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>نام</th><th>کارگزاری</th><th>مبلغ شارژ</th></tr></thead>
+          <tbody id="charges-body"><tr><td colspan="3">در حال دریافت اطلاعات...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h2>جدول دوم - محاسبه برداشت و طلب ماهانه</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>نام</th><th>مبلغ مجاز به برداشت ماهانه</th><th>مبلغ طلب اصلی</th></tr></thead>
+          <tbody id="claims-body"><tr><td colspan="3">در حال دریافت اطلاعات...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="empty-section">
+      <div class="empty-box" id="home-message">
+        در حال دریافت پیام...
+      </div>
+    </section>
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
