@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f3f4f6;
+  padding: 24px;
+  margin: 0;
+  color: #222;
+}
+.container { max-width: 1000px; margin: auto; }
+h1 { font-size: 25px; margin: 10px 0 28px; }
+h2 { color: #333; font-size: 20px; margin: 28px 0 15px; }
+table {
+  width: 100%; border-collapse: collapse; background: white;
+  margin-bottom: 30px; box-shadow: 0 3px 10px #0001;
+}
+th, td { border: 1px solid #ddd; padding: 13px 10px; text-align: center; }
+th { background: #2563eb; color: white; }
+tbody tr:nth-child(even) { background: #f8fafc; }
+tbody tr:hover { background: #eaf2ff; }
+.positive { color: #15803d; font-weight: bold; }
+.negative { color: #dc2626; font-weight: bold; }
+.table-wrap { width: 100%; overflow-x: auto; }
+.status { min-height: 24px; color: #b91c1c; }
+.topline { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+a { color: #2563eb; }
+.panel { background: #fff; padding: 18px; border-radius: 10px; margin: 20px 0; box-shadow: 0 3px 12px #0000000c; }
+.panel h2 { margin-top: 5px; }
+.form-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
+label { display: flex; flex-direction: column; gap: 7px; font-size: 14px; }
+input { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; min-width: 0; }
+.actions { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
+button { border: 0; border-radius: 6px; padding: 10px 16px; background: #2563eb; color: white; cursor: pointer; font: inherit; }
+button:hover { filter: brightness(.94); }
+button.secondary { background: #64748b; }
+button.danger { background: #dc2626; }
+button.small { padding: 7px 10px; margin: 2px; font-size: 13px; }
+@media (max-width: 650px) {
+  body { padding: 14px; }
+  .form-grid { grid-template-columns: 1fr; }
+  table { min-width: 600px; }
+  h1 { font-size: 21px; }
+}
+.empty-section {
+    margin-top: 30px;
+}
+
+.empty-box {
+    white-space: pre-wrap;
+    min-height: 100px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    color: black;
+    font-size: 15px;
+    text-align: center;
+}
